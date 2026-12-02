@@ -6,6 +6,7 @@ ashby:
 - abundant
 - afterquery
 - agzen
+- ai-bio
 - allen-control-systems
 - amplify
 - antares
@@ -28,6 +29,7 @@ ashby:
 - basis-research
 - bedrock-robotics
 - bild-ai
+- blacksmith
 - blp-digital
 - bobyard
 - bracket-bot
@@ -38,6 +40,7 @@ ashby:
 - chartahealth
 - cheiron
 - circleback
+- cocodelivery
 - collinear-ai
 - composio
 - conductorai
@@ -65,8 +68,6 @@ ashby:
 - fab2
 - fanvue
 - first-resonance
-- flint
-- formulary
 - forus
 - fsh
 - gecko-robotics
@@ -92,7 +93,6 @@ ashby:
 - inferact
 - instil
 - integrate
-- interplay
 - k-id
 - keyrock
 - kira
@@ -104,6 +104,7 @@ ashby:
 - lendable
 - light-inc
 - linkup
+- logiqal
 - mach9
 - machinacognita
 - makermaker
@@ -117,6 +118,7 @@ ashby:
 - modal
 - mossrobotics
 - neocognition
+- netic
 - nexttoken
 - nexus-cognitive
 - niural
@@ -128,7 +130,6 @@ ashby:
 - oneapp
 - onepot
 - onerobot
-- openart
 - openmind
 - opusclip
 - output
@@ -173,6 +174,7 @@ ashby:
 - spacial
 - spaice-tech
 - spaitial
+- standinsurance
 - steel
 - stradahq
 - subtotal
@@ -196,6 +198,7 @@ ashby:
 - vmax
 - voleon
 - warp-sciences
+- wayve
 - whatnot
 - withpace
 - worldengine
@@ -208,27 +211,27 @@ bamboohr:
 - amii
 - angelhost
 - avnan
+- bcmone
 - birdseyeaccount
 - calpionplutus
 - canyonaeroconnect
 - cetci
+- daycos
 - ecmtek
 - efifoundation
 - encepta
 - euna
 - flare
-- fpwa
 - fsp
-- geospectrum
 - intercept
 - ipconfigure
 - lunaroutpost
 - mariastechnology
 - northstarearthandspace
 - pictonmahoney
+- psuf
 - punchcut
 - rcoc
-- rexa
 - sedarotech
 - silverlogic
 - smule
@@ -264,7 +267,6 @@ greenhouse:
 - bgeinc
 - bgeinccampus
 - biohub
-- bluestaq
 - botauto
 - brave
 - braze
@@ -281,7 +283,6 @@ greenhouse:
 - co-op_intern
 - compeerfinancial
 - courierhealth
-- covar
 - crystaldynamics
 - cssmerge
 - ctccampusboard
@@ -298,6 +299,7 @@ greenhouse:
 - ecjobb
 - emergentlabsinc
 - energysolutionsinternships
+- engelhart
 - enova
 - eqtcorporation
 - eulerity
@@ -329,7 +331,7 @@ greenhouse:
 - gsacapital
 - hearst
 - hivefinancialsystems
-- horizonindustrieslimited
+- hootsuite
 - hpiq
 - hyannisportresearch
 - icapitalnetwork
@@ -349,11 +351,11 @@ greenhouse:
 - legendcareers
 - lightmatter
 - lilasciences
-- lucidsoftware
 - lumbermens
 - method
 - mill
 - minitab
+- moloco
 - momentenergy
 - morph
 - morsecorpcoop
@@ -361,7 +363,6 @@ greenhouse:
 - mwinternshipprogram
 - nasdaq
 - nationallifeinsurancecompany
-- nerostechnologies
 - neuralink
 - newsbreak
 - nex
@@ -378,8 +379,8 @@ greenhouse:
 - pdtpartners
 - perpay
 - phaidra
+- podium81
 - point72
-- profluent
 - protagonist
 - purestorage
 - quantiq
@@ -396,7 +397,6 @@ greenhouse:
 - scaleai
 - schonfeld
 - scmaea
-- scoutmotors
 - scoutspace
 - sesco
 - sevenresearch
@@ -405,6 +405,8 @@ greenhouse:
 - singlestore
 - sitimecorporation
 - skhynixmemorysolutionsamericainc
+- snorkelai
+- southernpovertylawcenter
 - spaceium
 - spacex
 - sparksoftcorporation
@@ -415,14 +417,13 @@ greenhouse:
 - studiokraftonboard
 - syskahennessy
 - tanium
+- tensordyne
 - tenstorrentuniversity
 - testnisc
 - thealleninstitute
 - thebrattlegroup
 - thenuclearcompany
 - tobogganlabs
-- toshibaglobalcommercesolutions
-- trace3
 - transmarketgroup
 - tribalscale
 - truveta
@@ -441,22 +442,21 @@ greenhouse:
 - workshop
 - workstream
 - wurljobs
-- xai
 - xantium
 - xpengmotors
 - ziprecruiter
+- zyngaearlycareers
 lever:
 - acceldata
 - acronaviation
 - analyticpartners
-- belvederetrading
+- atomcomputing
 - bestegg
 - bosonai
 - camstex
 - cesiumastro
 - cfsenergy
 - crestoperations
-- diversified-automation
 - duetti
 - dynamiccatholic
 - ekimetrics
@@ -477,7 +477,6 @@ lever:
 - magnetforensics
 - make-rain
 - matchgroup
-- momsmeals
 - multiplylabs
 - neighbor
 - parallelwireless
@@ -525,6 +524,7 @@ smartrecruiters:
 - interco
 - intuitive
 - keenfinity
+- klick1
 - kostalgroup
 - linkedin3
 - llnl
@@ -551,4 +551,3 @@ smartrecruiters:
 - wabtec
 - wellmarkinc
 - westerndigital
-- winsupply1
