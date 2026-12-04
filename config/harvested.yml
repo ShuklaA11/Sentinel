@@ -5,8 +5,6 @@ ashby:
 - abridge
 - abundant
 - afterquery
-- agzen
-- ai-bio
 - allen-control-systems
 - amplify
 - antares
@@ -21,7 +19,6 @@ ashby:
 - atalanta
 - atomicsemi
 - auctor
-- aurora-operations-inc
 - axiommath
 - barnes
 - base-power
@@ -71,7 +68,6 @@ ashby:
 - forus
 - fsh
 - gecko-robotics
-- genesis-molecular-ai
 - geniusai
 - genmd
 - georgian
@@ -85,13 +81,11 @@ ashby:
 - hiverge
 - horizon3ai
 - hoyoverse
-- hubs
 - human-computer-lab
 - hyphenate
 - ibotta
 - illumio
 - inferact
-- instil
 - integrate
 - k-id
 - keyrock
@@ -145,6 +139,7 @@ ashby:
 - pika
 - plot
 - pluralis-research
+- podium-automation
 - powertown
 - pramaana-labs
 - pylon-labs
@@ -175,8 +170,10 @@ ashby:
 - spacial
 - spaice-tech
 - standinsurance
+- starfish-space-inc
 - steel
 - subtotal
+- sunday
 - sygaldry-technologies
 - tacit
 - talos-trading
@@ -184,7 +181,6 @@ ashby:
 - telus-digital
 - terranova
 - the-exploration-company
-- the-robotics-company
 - tonicai
 - tracelabs
 - trainline
@@ -216,7 +212,7 @@ bamboohr:
 - birdseyeaccount
 - calpionplutus
 - canyonaeroconnect
-- cetci
+- daycos
 - ecmtek
 - efifoundation
 - euna
@@ -226,7 +222,6 @@ bamboohr:
 - ipconfigure
 - lunaroutpost
 - mariastechnology
-- northstarearthandspace
 - pictonmahoney
 - psuf
 - punchcut
@@ -269,8 +264,10 @@ greenhouse:
 - c3ascend
 - capitaltg
 - capstoneinvestmentadvisors
+- cariadinc
 - cartesiansystems
 - castelioncorporation
+- cellsignalingtechnology79
 - centerforstrategicandinternationalstudiesinc
 - chicagotradingcampus
 - clarityinnovates
@@ -345,7 +342,6 @@ greenhouse:
 - legendcareers
 - lightmatter
 - lilasciences
-- lumbermens
 - method
 - mill
 - minitab
@@ -355,7 +351,6 @@ greenhouse:
 - morsecorpcoop
 - muonspace
 - mwinternshipprogram
-- nasdaq
 - nationallifeinsurancecompany
 - neuralink
 - newsbreak
@@ -383,14 +378,12 @@ greenhouse:
 - radixuniversity
 - rfsmart
 - roboforce
-- rocketlab
 - ruggedrobotics
 - samsungresearchamericainternship
 - samsungsemiconductor
 - scaleai
 - schonfeld
 - scmaea
-- scoutspace
 - sesco
 - sevenresearch
 - sharkninjaoperatingllc
@@ -443,11 +436,11 @@ lever:
 - acronaviation
 - analyticpartners
 - atomcomputing
-- bestegg
 - bosonai
 - camstex
 - cesiumastro
 - cfsenergy
+- chirprobotics
 - crestoperations
 - diamondfoundry
 - duetti
@@ -460,12 +453,10 @@ lever:
 - fireworkhq
 - futo-org
 - genbio
-- go-cloudforce
 - hermeus
 - ifm-us
 - intropic
 - kabam
-- kepler
 - kitware
 - magnetforensics
 - make-rain
@@ -484,6 +475,7 @@ lever:
 - shyftlabs
 - simberobotics
 - solopulseco
+- sonatype
 - standtogether
 - stradaeducation
 - syntax
@@ -528,11 +520,10 @@ smartrecruiters:
 - regdeskinc
 - renesaselectronics
 - resultant
-- servicenow
 - sgs
 - sightcall
+- socotecukireland
 - solidigm
-- springventuregroup1
 - syngentagroup
 - ttp1
 - veoliaenvironnementsa
