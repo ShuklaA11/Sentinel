@@ -22,7 +22,6 @@ ashby:
 - axiommath
 - barnes
 - base-power
-- baseten
 - basis-research
 - bedrock-robotics
 - bild-ai
@@ -38,6 +37,7 @@ ashby:
 - cheiron
 - circleback
 - cocodelivery
+- code-metal
 - collinear-ai
 - composio
 - conductorai
@@ -94,7 +94,6 @@ ashby:
 - kos
 - laminar-jobs
 - latent
-- leantechniques
 - lendable
 - light-inc
 - linkup
@@ -142,6 +141,7 @@ ashby:
 - podium-automation
 - powertown
 - pramaana-labs
+- preference-model
 - pylon-labs
 - quadrillion-labs
 - qumulo
@@ -152,11 +152,11 @@ ashby:
 - reliable-robotics
 - relling
 - remanence
+- rescale
 - reviserobotics
 - rhoda-ai
 - rilla
 - rivet
-- runna
 - saronic
 - scout-ai
 - semgrep
@@ -180,6 +180,7 @@ ashby:
 - teamworks
 - telus-digital
 - terranova
+- teza-technologies
 - the-exploration-company
 - tonicai
 - tracelabs
@@ -220,6 +221,7 @@ bamboohr:
 - fsp
 - intercept
 - ipconfigure
+- kawartha
 - lunaroutpost
 - mariastechnology
 - pictonmahoney
@@ -232,16 +234,17 @@ bamboohr:
 - specteraerospace
 - ssicorporate
 - vaticoutsourcing
-- waterforgood
 greenhouse:
 - 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro
 - acluinternships
 - addepar1
 - aidashinc
 - akunacapitaloci
+- ambiqmicroinc
 - amendconsulting
 - amperesand
 - andurilindustries
+- aon3d
 - appian
 - arcboatcompany
 - arcesiumllc
@@ -284,6 +287,7 @@ greenhouse:
 - dept
 - didi
 - divergent
+- dlhcorporation
 - doordashcanada
 - drweng
 - duolingounirecruitment
@@ -338,6 +342,7 @@ greenhouse:
 - jomboymedia
 - judihealth
 - kasa
+- kensingtontours
 - langanengineeringandenvironmentalservicesllc
 - legendcareers
 - lightmatter
@@ -355,7 +360,6 @@ greenhouse:
 - neuralink
 - newsbreak
 - nex
-- nisc
 - nyisocoops
 - nyisointernships
 - octaura
@@ -402,9 +406,10 @@ greenhouse:
 - studentprogram
 - studiokraftonboard
 - syskahennessy
+- tactilemedical
 - tanium
 - tenstorrentuniversity
-- testnisc
+- terrapowerllc
 - thealleninstitute
 - thebrattlegroup
 - thenuclearcompany
@@ -421,13 +426,13 @@ greenhouse:
 - vmax
 - voloridgeinvestmentmanagement
 - voyagertechnologiesinc
-- walleyecapital-external-students
 - whitewatermidstream
 - woolpert
 - workshop
 - workstream
 - wurljobs
 - xantium
+- xometry
 - xpengmotors
 - ziprecruiter
 - zyngaearlycareers
@@ -476,6 +481,7 @@ lever:
 - simberobotics
 - solopulseco
 - sonatype
+- spotify
 - standtogether
 - stradaeducation
 - syntax
@@ -515,7 +521,6 @@ smartrecruiters:
 - m3usa
 - nbcuniversal3
 - paconsulting
-- qsl
 - redbull
 - regdeskinc
 - renesaselectronics
