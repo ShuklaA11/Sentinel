@@ -2,7 +2,6 @@
 # Mostly startups. Merged into the poll on top of companies.yml.
 ashby:
 - 42dot
-- abridge
 - abundant
 - afterquery
 - allen-control-systems
@@ -215,7 +214,6 @@ bamboohr:
 - ecmtek
 - efifoundation
 - euna
-- flare
 - fsp
 - intercept
 - ipconfigure
@@ -223,7 +221,6 @@ bamboohr:
 - lunaroutpost
 - mariastechnology
 - pictonmahoney
-- psuf
 - punchcut
 - rcoc
 - sedarotech
@@ -242,7 +239,6 @@ greenhouse:
 - amendconsulting
 - amperesand
 - andurilindustries
-- aon3d
 - appian
 - arcboatcompany
 - arcesiumllc
@@ -266,13 +262,11 @@ greenhouse:
 - c3ascend
 - capitaltg
 - capstoneinvestmentadvisors
-- cariadinc
 - cartesiansystems
 - castelioncorporation
 - cellsignalingtechnology79
 - centerforstrategicandinternationalstudiesinc
 - chicagotradingcampus
-- clarityinnovates
 - clockworksystems
 - cloudflare
 - compeerfinancial
@@ -289,6 +283,7 @@ greenhouse:
 - dlhcorporation
 - doordashcanada
 - drweng
+- dsa-coop
 - duolingounirecruitment
 - dvtrading
 - ecjobb
@@ -411,6 +406,7 @@ greenhouse:
 - thebrattlegroup
 - thenuclearcompany
 - tobogganlabs
+- togetherai
 - transmarketgroup
 - tribalscale
 - truveta
@@ -458,7 +454,6 @@ lever:
 - hermeus
 - ifm-us
 - intropic
-- kabam
 - kitware
 - magnetforensics
 - make-rain
@@ -507,7 +502,6 @@ smartrecruiters:
 - huckadventures
 - inbulkscorp
 - infinitequant
-- interco
 - intuitive
 - keenfinity
 - klick1
@@ -520,7 +514,6 @@ smartrecruiters:
 - paconsulting
 - redbull
 - regdeskinc
-- renesaselectronics
 - resultant
 - sgs
 - sightcall
@@ -528,6 +521,7 @@ smartrecruiters:
 - solidigm
 - syngentagroup
 - ttp1
+- ukatomicenergyauthority
 - veoliaenvironnementsa
 - wabashvalleypoweralliance
 - wabtec
