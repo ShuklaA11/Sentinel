@@ -2,9 +2,11 @@
 # Mostly startups. Merged into the poll on top of companies.yml.
 ashby:
 - 42dot
+- absci
 - abundant
 - afterquery
 - allen-control-systems
+- american-housing
 - amplify
 - antares
 - anthelioncap
@@ -81,7 +83,6 @@ ashby:
 - hiverge
 - horizon3ai
 - hoyoverse
-- human-computer-lab
 - hyphenate
 - ibotta
 - illumio
@@ -94,7 +95,6 @@ ashby:
 - kos
 - laminar-jobs
 - latent
-- lendable
 - light-inc
 - linkup
 - mach9
@@ -116,7 +116,6 @@ ashby:
 - nexus-cognitive
 - niural
 - normalcomputing
-- npx
 - nubank
 - odys-aviation
 - odysseyml
@@ -128,7 +127,6 @@ ashby:
 - pangramlabs
 - parabola-io
 - parspec
-- patreon
 - persona
 - phoebe-work
 - phonely
@@ -166,7 +164,6 @@ ashby:
 - skydio
 - snowflake
 - spacial
-- spaice-tech
 - standinsurance
 - starfish-space-inc
 - steel
@@ -198,11 +195,12 @@ ashby:
 - whatnot
 - withpace
 - worldengine
+- worldmechanics
 - xona-space
 - xterra
 - yotta
-- zus-health
 bamboohr:
+- acquiredata
 - alloptions
 - amii
 - angelhost
@@ -236,9 +234,11 @@ greenhouse:
 - addepar1
 - aidashinc
 - akunacapitaloci
+- ambiqmicroinc
 - amendconsulting
 - amperesand
 - andurilindustries
+- aon3d
 - appian
 - arcboatcompany
 - arcesiumllc
@@ -280,14 +280,12 @@ greenhouse:
 - dept
 - didi
 - divergent
-- dlhcorporation
 - doordashcanada
 - drweng
 - dsa-coop
 - duolingounirecruitment
 - dvtrading
 - ecjobb
-- emergentlabsinc
 - energysolutionsinternships
 - engelhart
 - enova
@@ -320,7 +318,6 @@ greenhouse:
 - hearst
 - heartflowinc
 - hivefinancialsystems
-- hootsuite
 - hpiq
 - hyannisportresearch
 - icapitalnetwork
@@ -340,6 +337,7 @@ greenhouse:
 - legendcareers
 - lightmatter
 - lilasciences
+- mercury
 - merqube
 - method
 - mill
@@ -350,6 +348,7 @@ greenhouse:
 - morsecorpcoop
 - muonspace
 - mwinternshipprogram
+- nasdaq
 - nationallifeinsurancecompany
 - neuralink
 - newsbreak
@@ -416,12 +415,10 @@ greenhouse:
 - usafacts
 - vardaspace
 - verkada
-- viamrobotics
 - virtu
 - vmax
 - voloridgeinvestmentmanagement
 - voyagertechnologiesinc
-- whitewatermidstream
 - woolpert
 - workshop
 - workstream
@@ -443,6 +440,7 @@ lever:
 - chirprobotics
 - crestoperations
 - diamondfoundry
+- dodmg
 - duetti
 - dynamiccatholic
 - ekimetrics
@@ -456,6 +454,7 @@ lever:
 - hermeus
 - ifm-us
 - intropic
+- kepler
 - kitware
 - magnetforensics
 - make-rain
@@ -475,7 +474,6 @@ lever:
 - simberobotics
 - solopulseco
 - sonatype
-- spotify
 - standtogether
 - stradaeducation
 - syntax
@@ -483,6 +481,7 @@ lever:
 - tri
 - upscale-ai
 - veeva
+- virginiagreen
 - waabi
 - wepclinical
 - woven-by-toyota
@@ -499,6 +498,7 @@ smartrecruiters:
 - beumergroup1
 - boschgroup
 - carlisle
+- cityofphiladelphia
 - clinicalink
 - customshow
 - encephaloinvestments
