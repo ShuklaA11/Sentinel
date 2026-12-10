@@ -18,12 +18,12 @@ ashby:
 - astro-mechanica
 - atalanta
 - atomicsemi
-- auctor
 - austinsensing
 - axiommath
 - barnes
 - base-power
 - basis-research
+- bayesianhealth
 - bedrock-robotics
 - bild-ai
 - blacksmith
@@ -33,6 +33,7 @@ ashby:
 - bridgeneurotech
 - build-ai
 - category-labs
+- cerebras
 - certa
 - chartahealth
 - cheiron
@@ -51,7 +52,6 @@ ashby:
 - ctgt
 - cyvl
 - dandy
-- decagon
 - dedalus-labs
 - designrulesco
 - dexmate
@@ -73,6 +73,7 @@ ashby:
 - geniusai
 - genmd
 - georgian
+- goaly
 - graymatter-robotics
 - gritt
 - hadrian-automation
@@ -83,6 +84,7 @@ ashby:
 - hiverge
 - horizon3ai
 - hoyoverse
+- hypercubic
 - hyphenate
 - ibotta
 - illumio
@@ -123,9 +125,7 @@ ashby:
 - onerobot
 - openmind
 - opusclip
-- output
 - pangramlabs
-- parabola-io
 - parspec
 - persona
 - phoebe-work
@@ -177,7 +177,6 @@ ashby:
 - terranova
 - teza-technologies
 - the-exploration-company
-- tonicai
 - tracelabs
 - trainline
 - trajectory
@@ -197,7 +196,6 @@ ashby:
 - worldengine
 - worldmechanics
 - xona-space
-- xterra
 - yotta
 bamboohr:
 - acquiredata
@@ -211,6 +209,7 @@ bamboohr:
 - calpionplutus
 - canyonaeroconnect
 - daycos
+- dfx5hq
 - ecmtek
 - efifoundation
 - euna
@@ -233,9 +232,7 @@ greenhouse:
 - 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro
 - addepar1
 - aidashinc
-- akunacapitaloci
 - ambiqmicroinc
-- amendconsulting
 - amperesand
 - andurilindustries
 - aon3d
@@ -264,8 +261,8 @@ greenhouse:
 - capstoneinvestmentadvisors
 - cartesiansystems
 - castelioncorporation
-- cellsignalingtechnology79
 - centerforstrategicandinternationalstudiesinc
+- chaosindustries
 - chicagotradingcampus
 - clockworksystems
 - cloudflare
@@ -294,18 +291,16 @@ greenhouse:
 - exoduspoint
 - fanaticscollectibles
 - faradayfuture
-- farmersmutualhailinsurancecompany
 - fccincinnati
 - figureai
 - fiveringsllc
 - flagshippioneeringinc
-- flowtraders
+- forwardnetworks
 - foundenergy
 - freeformfuturecorp
 - fspco-op012325
 - gardacp
 - garnerhealth
-- gcmgrosvenor
 - genevatrading
 - genscript
 - gofundme
@@ -371,6 +366,7 @@ greenhouse:
 - quantiq
 - quberesearchandtechnologies
 - queracomputinginc
+- redapt
 - rfsmart
 - roboforce
 - ruggedrobotics
@@ -397,7 +393,6 @@ greenhouse:
 - stratolaunch
 - studentinternships
 - studentprogram
-- studiokraftonboard
 - syskahennessy
 - tactilemedical
 - tanium
@@ -437,13 +432,13 @@ lever:
 - camstex
 - cesiumastro
 - cfsenergy
-- chirprobotics
 - crestoperations
 - diamondfoundry
 - dodmg
 - duetti
 - dynamiccatholic
 - ekimetrics
+- emersoncollective
 - epwealth
 - eqbank
 - exowatt
@@ -479,6 +474,7 @@ lever:
 - syntax
 - thea
 - tri
+- until
 - upscale-ai
 - veeva
 - virginiagreen
