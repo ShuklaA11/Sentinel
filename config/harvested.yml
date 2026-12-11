@@ -2,7 +2,6 @@
 # Mostly startups. Merged into the poll on top of companies.yml.
 ashby:
 - 42dot
-- absci
 - abundant
 - afterquery
 - allen-control-systems
@@ -22,6 +21,8 @@ ashby:
 - axiommath
 - barnes
 - base-power
+- basecamp-research
+- baseten
 - basis-research
 - bayesianhealth
 - bedrock-robotics
@@ -37,7 +38,6 @@ ashby:
 - certa
 - chartahealth
 - cheiron
-- circleback
 - cocodelivery
 - code-metal
 - coderabbit
@@ -51,7 +51,6 @@ ashby:
 - crusoe
 - ctgt
 - cyvl
-- dandy
 - dedalus-labs
 - designrulesco
 - dexmate
@@ -96,7 +95,6 @@ ashby:
 - kognitos
 - kos
 - laminar-jobs
-- latent
 - light-inc
 - linkup
 - mach9
@@ -192,6 +190,7 @@ ashby:
 - warp-sciences
 - wayve
 - whatnot
+- winklevosscapital
 - withpace
 - worldengine
 - worldmechanics
@@ -212,7 +211,6 @@ bamboohr:
 - dfx5hq
 - ecmtek
 - efifoundation
-- euna
 - fsp
 - intercept
 - ipconfigure
@@ -225,7 +223,6 @@ bamboohr:
 - sedarotech
 - silverlogic
 - smule
-- specteraerospace
 - ssicorporate
 - vaticoutsourcing
 greenhouse:
@@ -299,9 +296,11 @@ greenhouse:
 - foundenergy
 - freeformfuturecorp
 - fspco-op012325
+- galaxydigitalservices
 - gardacp
 - garnerhealth
 - genevatrading
+- geniussports
 - genscript
 - gofundme
 - graphcore
@@ -324,7 +323,6 @@ greenhouse:
 - integrainterns
 - inversionspace
 - janestreet
-- joblinks
 - jomboymedia
 - kasa
 - krollbondratingagency
@@ -359,6 +357,7 @@ greenhouse:
 - pdtpartners
 - perpay
 - phaidra
+- planetlabs
 - podium81
 - point72
 - protagonist
@@ -422,7 +421,6 @@ greenhouse:
 - xometry
 - xpengmotors
 - ziprecruiter
-- zyngaearlycareers
 lever:
 - acceldata
 - acronaviation
@@ -441,15 +439,16 @@ lever:
 - emersoncollective
 - epwealth
 - eqbank
+- evr
 - exowatt
 - field-ai
 - fireworkhq
 - futo-org
 - genbio
 - hermeus
+- humble-robotics
 - ifm-us
 - intropic
-- kepler
 - kitware
 - magnetforensics
 - make-rain
@@ -494,7 +493,6 @@ smartrecruiters:
 - beumergroup1
 - boschgroup
 - carlisle
-- cityofphiladelphia
 - clinicalink
 - customshow
 - encephaloinvestments
