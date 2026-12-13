@@ -22,7 +22,6 @@ ashby:
 - barnes
 - base-power
 - basecamp-research
-- baseten
 - basis-research
 - bayesianhealth
 - bedrock-robotics
@@ -92,6 +91,7 @@ ashby:
 - k-id
 - keyrock
 - kira
+- kognitos
 - kos
 - laminar-jobs
 - light-inc
@@ -135,6 +135,7 @@ ashby:
 - podium-automation
 - powertown
 - pramaana-labs
+- preference-model
 - pylon-labs
 - quadrillion-labs
 - qumulo
@@ -475,6 +476,7 @@ lever:
 - veeva
 - virginiagreen
 - waabi
+- wepclinical
 - woven-by-toyota
 - xcimer
 - zoox
