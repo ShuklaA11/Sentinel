@@ -3,6 +3,7 @@
 ashby:
 - 42dot
 - abundant
+- aevius
 - afterquery
 - allen-control-systems
 - american-housing
@@ -68,7 +69,6 @@ ashby:
 - fsh
 - g2
 - gecko-robotics
-- geniusai
 - genmd
 - georgian
 - goaly
@@ -124,7 +124,6 @@ ashby:
 - opusclip
 - pangramlabs
 - parspec
-- persona
 - phoebe-work
 - phonely
 - phonic
@@ -140,7 +139,6 @@ ashby:
 - quadrillion-labs
 - qumulo
 - range
-- realmalliance
 - reflect-orbital
 - regent
 - reliable-robotics
@@ -181,7 +179,6 @@ ashby:
 - trener-robotics
 - tryroam
 - twin-so
-- valstad
 - veeda-ai
 - vendelux
 - vital-lyfe
@@ -206,9 +203,9 @@ bamboohr:
 - blandandassociates
 - calpionplutus
 - canyonaeroconnect
+- connellypartners
 - daycos
 - dfx5hq
-- ecmtek
 - efifoundation
 - fsp
 - intercept
@@ -254,7 +251,6 @@ greenhouse:
 - braze
 - c3ascend
 - capitaltg
-- capstoneinvestmentadvisors
 - cartesiansystems
 - castelioncorporation
 - centerforstrategicandinternationalstudiesinc
@@ -273,6 +269,7 @@ greenhouse:
 - dept
 - didi
 - divergent
+- dmcengineering_campus
 - doordashcanada
 - drweng
 - dsa-coop
@@ -288,6 +285,7 @@ greenhouse:
 - exoduspoint
 - fanaticscollectibles
 - faradayfuture
+- farmcreditbankoftexas
 - fccincinnati
 - figureai
 - fiveringsllc
@@ -328,9 +326,7 @@ greenhouse:
 - legendcareers
 - lightmatter
 - lilasciences
-- mercury
 - merqube
-- method
 - mill
 - minitab
 - moloco
@@ -339,7 +335,6 @@ greenhouse:
 - morsecorpcoop
 - muonspace
 - mwinternshipprogram
-- nasdaq
 - nationallifeinsurancecompany
 - neuralink
 - newsbreak
@@ -355,6 +350,7 @@ greenhouse:
 - pdtpartners
 - perpay
 - phaidra
+- planetlabs
 - podium81
 - point72
 - protagonist
@@ -399,10 +395,8 @@ greenhouse:
 - thealleninstitute
 - thebrattlegroup
 - thenuclearcompany
-- togetherai
 - trace3
 - transmarketgroup
-- tribalscale
 - truveta
 - twosixtechnologies
 - usafacts
@@ -414,7 +408,6 @@ greenhouse:
 - voyagertechnologiesinc
 - woolpert
 - workshop
-- workstream
 - wurljobs
 - xantium
 - xometry
@@ -466,7 +459,6 @@ lever:
 - simberobotics
 - solopulseco
 - sonatype
-- standtogether
 - stradaeducation
 - syntax
 - thea
@@ -476,13 +468,11 @@ lever:
 - veeva
 - virginiagreen
 - waabi
-- wepclinical
 - woven-by-toyota
 - xcimer
 - zoox
 smartrecruiters:
 - abbvie
-- acumatica
 - aerovect
 - ajbell1
 - aristanetworks
@@ -500,7 +490,6 @@ smartrecruiters:
 - intuitive
 - keenfinity
 - klick1
-- kostalgroup
 - linkedin3
 - llnl
 - luxemediallc
