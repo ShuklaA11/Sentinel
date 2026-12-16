@@ -5,10 +5,10 @@ ashby:
 - abundant
 - aevius
 - afterquery
+- airspace-intelligence
 - allen-control-systems
 - american-housing
-- amplify
-- antares
+- angi
 - anthelioncap
 - apex-technology-inc
 - architect
@@ -38,6 +38,7 @@ ashby:
 - certa
 - chartahealth
 - cheiron
+- cobot
 - cocodelivery
 - code-metal
 - coderabbit
@@ -56,7 +57,6 @@ ashby:
 - dexmate
 - droyd
 - dryft
-- eightsleep
 - ema
 - engramme
 - espa
@@ -128,7 +128,6 @@ ashby:
 - phonely
 - phonic
 - physicalintelligence
-- pika
 - plot
 - pluralis-research
 - podium-automation
@@ -156,6 +155,7 @@ ashby:
 - sfdata
 - shield
 - sierra
+- silnahealth
 - skyband
 - skydio
 - snowflake
@@ -204,6 +204,7 @@ bamboohr:
 - calpionplutus
 - canyonaeroconnect
 - connellypartners
+- csmc
 - daycos
 - dfx5hq
 - efifoundation
@@ -212,14 +213,13 @@ bamboohr:
 - ipconfigure
 - kawartha
 - lunaroutpost
-- madisonint
 - mariastechnology
 - punchcut
 - rcoc
+- securitymetrics
 - sedarotech
 - silverlogic
 - smule
-- ssicorporate
 - vaticoutsourcing
 greenhouse:
 - 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro
@@ -230,11 +230,8 @@ greenhouse:
 - andurilindustries
 - aon3d
 - appian
-- arcboatcompany
 - arcesiumllc
 - argmax
-- artefactlinkedin
-- artefactnoram
 - asteraearlycareer2027
 - astranis
 - atoms
@@ -278,11 +275,9 @@ greenhouse:
 - echodyneinternships
 - ecjobb
 - energysolutionsinternships
-- engelhart
 - enova
 - eqtcorporation
 - eulerity
-- exoduspoint
 - fanaticscollectibles
 - faradayfuture
 - farmcreditbankoftexas
@@ -296,7 +291,6 @@ greenhouse:
 - fspco-op012325
 - galaxydigitalservices
 - gardacp
-- genevatrading
 - geniussports
 - genscript
 - gofundme
@@ -304,7 +298,6 @@ greenhouse:
 - graphcore-early-careers
 - gravitonresearchcapital
 - groma
-- grvty
 - gsacapital
 - hearst
 - heartflowinc
@@ -321,6 +314,7 @@ greenhouse:
 - inversionspace
 - janestreet
 - jomboymedia
+- judihealth
 - krollbondratingagency
 - langanengineeringandenvironmentalservicesllc
 - legendcareers
@@ -330,12 +324,12 @@ greenhouse:
 - mill
 - minitab
 - moloco
-- momentenergy
 - morph
 - morsecorpcoop
 - muonspace
 - mwinternshipprogram
 - nationallifeinsurancecompany
+- neptunemedical
 - neuralink
 - newsbreak
 - nex
@@ -358,7 +352,6 @@ greenhouse:
 - quantiq
 - quberesearchandtechnologies
 - queracomputinginc
-- redapt
 - rfsmart
 - roboforce
 - rocketlab
@@ -408,6 +401,7 @@ greenhouse:
 - voyagertechnologiesinc
 - woolpert
 - workshop
+- workstream
 - wurljobs
 - xantium
 - xometry
@@ -419,6 +413,7 @@ lever:
 - analyticpartners
 - atomcomputing
 - bosonai
+- brightmachines
 - camstex
 - cesiumastro
 - cfsenergy
@@ -431,6 +426,7 @@ lever:
 - emersoncollective
 - epwealth
 - eqbank
+- esrtreit
 - evr
 - exowatt
 - field-ai
@@ -461,6 +457,7 @@ lever:
 - sonatype
 - stradaeducation
 - syntax
+- tahoebio-ai
 - thea
 - tri
 - until
@@ -473,6 +470,7 @@ lever:
 - zoox
 smartrecruiters:
 - abbvie
+- acumatica
 - aerovect
 - ajbell1
 - aristanetworks
