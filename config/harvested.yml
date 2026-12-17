@@ -34,7 +34,6 @@ ashby:
 - bracket-bot
 - bridgeneurotech
 - build-ai
-- category-labs
 - cerebras
 - certa
 - chartahealth
@@ -63,12 +62,12 @@ ashby:
 - espa
 - etched
 - exa
+- exponential
 - fab2
 - fanvue
 - first-resonance
 - forus
 - fsh
-- g2
 - gecko-robotics
 - genmd
 - georgian
@@ -76,6 +75,7 @@ ashby:
 - graymatter-robotics
 - gritt
 - hadrian-automation
+- handshake
 - happyrobot
 - heliux
 - heron-power
@@ -133,7 +133,6 @@ ashby:
 - physicalintelligence
 - plot
 - pluralis-research
-- podium-automation
 - powertown
 - pramaana-labs
 - preference-model
@@ -168,6 +167,7 @@ ashby:
 - steel
 - subtotal
 - sunday
+- superhuman
 - sygaldry-technologies
 - tacit
 - talos-trading
@@ -219,11 +219,11 @@ bamboohr:
 - mariastechnology
 - punchcut
 - rcoc
+- saaz
 - securitymetrics
 - sedarotech
 - silverlogic
 - smule
-- vaticoutsourcing
 greenhouse:
 - 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro
 - addepar1
@@ -381,6 +381,7 @@ greenhouse:
 - stratolaunch
 - studentinternships
 - studentprogram
+- summer2027
 - syskahennessy
 - tactilemedical
 - tanium
@@ -402,7 +403,6 @@ greenhouse:
 - voyagertechnologiesinc
 - woolpert
 - workshop
-- workstream
 - wurljobs
 - xantium
 - xometry
@@ -411,7 +411,6 @@ greenhouse:
 lever:
 - acceldata
 - acronaviation
-- analyticpartners
 - atomcomputing
 - bosonai
 - brightmachines
@@ -439,7 +438,6 @@ lever:
 - ifm-us
 - intropic
 - kitware
-- magnetforensics
 - make-rain
 - matchgroup
 - multiplylabs
@@ -503,6 +501,7 @@ smartrecruiters:
 - socotecukireland
 - solidigm
 - syngentagroup
+- thewonderfulcompany
 - ttp1
 - ukatomicenergyauthority
 - veoliaenvironnementsa
