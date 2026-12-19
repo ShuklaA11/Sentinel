@@ -34,7 +34,6 @@ ashby:
 - bracket-bot
 - bridgeneurotech
 - build-ai
-- cerebras
 - certa
 - chartahealth
 - cheiron
@@ -83,6 +82,7 @@ ashby:
 - horizon3ai
 - hoyoverse
 - hud
+- hudson-pacific-properties
 - hypercubic
 - hyphenate
 - ibotta
@@ -129,7 +129,6 @@ ashby:
 - philolabs
 - phoebe-work
 - phonely
-- phonic
 - physicalintelligence
 - plot
 - pluralis-research
@@ -140,6 +139,7 @@ ashby:
 - quadrillion-labs
 - qumulo
 - range
+- redwoodresearch
 - reflect-orbital
 - regent
 - reliable-robotics
@@ -166,7 +166,6 @@ ashby:
 - starfish-space-inc
 - steel
 - subtotal
-- sunday
 - superhuman
 - sygaldry-technologies
 - tacit
@@ -176,7 +175,6 @@ ashby:
 - teza-technologies
 - the-exploration-company
 - tracelabs
-- trainline
 - trajectory
 - trener-robotics
 - tryroam
@@ -213,10 +211,10 @@ bamboohr:
 - extantaero
 - fsp
 - intercept
+- investure
 - ipconfigure
 - kawartha
 - lunaroutpost
-- mariastechnology
 - rcoc
 - securitymetrics
 - sedarotech
@@ -262,6 +260,7 @@ greenhouse:
 - datacor
 - deeplocal
 - deliveroo
+- densityai
 - dept
 - didi
 - divergent
@@ -349,7 +348,6 @@ greenhouse:
 - prophet
 - protagonist
 - purestorage
-- quantiq
 - quberesearchandtechnologies
 - queracomputinginc
 - rfsmart
@@ -430,7 +428,6 @@ lever:
 - field-ai
 - fireworkhq
 - futo-org
-- genbio
 - hermeus
 - humble-robotics
 - ifm-us
@@ -438,6 +435,7 @@ lever:
 - kitware
 - make-rain
 - matchgroup
+- mirego
 - multiplylabs
 - parallelwireless
 - pattern
@@ -446,12 +444,10 @@ lever:
 - rosaiclabs
 - runlaminar
 - salesdemo-jr
-- saviynt
 - shopback-2
 - shyftlabs
 - simberobotics
 - solopulseco
-- sonatype
 - stradaeducation
 - syntax
 - tahoebio-ai
@@ -467,9 +463,10 @@ lever:
 - zoox
 smartrecruiters:
 - abbvie
-- acumatica
+- aecom2
 - aerovect
 - ajbell1
+- apexcleanenergy
 - aristanetworks
 - axleinformaticsllc
 - bertelsmann-jobs
@@ -503,7 +500,6 @@ smartrecruiters:
 - thewonderfulcompany
 - ttp1
 - ukatomicenergyauthority
-- veolia
 - veoliaenvironnementsa
 - wabashvalleypoweralliance
 - wabtec
