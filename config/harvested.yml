@@ -2,7 +2,6 @@
 # Mostly startups. Merged into the poll on top of companies.yml.
 ashby:
 - 1x
-- 282fac21-5bf2-4821-b2e2-c3b80daa375d
 - 42dot
 - abridge
 - abundant
@@ -34,7 +33,6 @@ ashby:
 - bobyard
 - bracket-bot
 - bridgeneurotech
-- build-ai
 - centerfield
 - certa
 - chartahealth
@@ -279,8 +277,10 @@ greenhouse:
 - echo
 - echodyneinternships
 - ecjobb
+- eginterns
 - elementbiosciences
 - energysolutionsinternships
+- enfos
 - engelhart
 - enova
 - eqtcorporation
@@ -312,6 +312,7 @@ greenhouse:
 - icapitalnetwork
 - iconiqhandshake
 - idmeuniversityrecruiting
+- imanage
 - integra
 - integrainterns
 - inversionspace
@@ -384,7 +385,9 @@ greenhouse:
 - studentinternships
 - studentprogram
 - summer2027
+- summer_intern_program
 - syskahennessy
+- t2earlycareers
 - tactilemedical
 - tanium
 - tapestryenergy
@@ -510,6 +513,5 @@ smartrecruiters:
 - veolia
 - veoliaenvironnementsa
 - wabashvalleypoweralliance
-- wabtec
 - wellmarkinc
 - westerndigital
