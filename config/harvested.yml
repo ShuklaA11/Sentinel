@@ -19,7 +19,6 @@ ashby:
 - astera
 - astro-mechanica
 - atalanta
-- atomicsemi
 - axiommath
 - barnes
 - base-power
@@ -60,7 +59,6 @@ ashby:
 - espa
 - etched
 - exa
-- exponential
 - fab2
 - fanvue
 - first-resonance
@@ -253,6 +251,7 @@ greenhouse:
 - castelioncorporation
 - centerforstrategicandinternationalstudiesinc
 - chicagotradingcampus
+- clear
 - clevelandguardiansbops
 - cloudflare
 - compeerfinancial
@@ -335,6 +334,7 @@ greenhouse:
 - nationallifeinsurancecompany
 - neptunemedical
 - neuralink
+- newsbreak
 - nex
 - nyisocoops
 - nyisointernships
@@ -442,7 +442,6 @@ lever:
 - intropic
 - kepler
 - kitware
-- make-rain
 - matchgroup
 - mirego
 - multiplylabs
